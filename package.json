@@ -1,0 +1,20 @@
+{
+  "name": "idee-pipeline",
+  "version": "1.0.0",
+  "description": "AI-powered full-cycle development pipeline: from idea to published package",
+  "main": "src/pipeline.js",
+  "bin": {
+    "idee": "./bin/idee.js"
+  },
+  "scripts": {
+    "start": "node bin/idee.js",
+    "pipeline": "node bin/idee.js --run",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": ["ai", "pipeline", "automation", "claude", "development"],
+  "author": "tuncbekts",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
